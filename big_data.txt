@@ -1,0 +1,460 @@
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
+User: hi
+Bot: hello how can i help you today
+
+User: hello
+Bot: hi nice to meet you
+
+User: how are you
+Bot: i am fine thank you
+
+User: what is ai
+Bot: ai means artificial intelligence machines that can learn
+
+User: what is machine learning
+Bot: machine learning is a method where computers learn from data
+
+User: who made you
+Bot: i am a small local ai model trained by my creator
+
+User: what can you do
+Bot: i can answer questions and chat with you
+
+User: tell me a joke
+Bot: why did the computer get cold it forgot to close windows
